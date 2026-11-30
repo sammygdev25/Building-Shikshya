@@ -8,3 +8,12 @@ Much of my work has been focused on understanding and addressing these problems.
 
 This repository serves as a public record of my work on Shikshya, including architectural decisions, engineering challenges, experimental findings, and future development plans. The accompanying documents reflect both what I have implemented and what I am still working toward. Shikshya remains a work in progress, and there are many problems I have yet to solve. 
 My intention is to continue documenting this journey, including the failures and lessons learned along the way. I am interested not simply in how much software AI can generate, but in how reliably, securely, and sustainably it can be engineered.
+
+license 
+none for this doc 
+
+Building Shikshya
+Greenfield Pipeline Architecture, Healthcare Modules, and Engineering Sustainability
+
+Author: Samu Gurung
+Date: November 30, 2026
