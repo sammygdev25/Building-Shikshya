@@ -1,4 +1,4 @@
-# Building Shikshya (an ai coding agent); MY Personal commitment, growth, work, and leaving a paper trail. : ) 
+# Building Shikshya (an ai coding agent); My Personal commitment, growth, work, and leaving a paper trail. : ) 
 
 I have been working on Shikshya independently for approximately two years. What started as an exploration of artificial intelligence gradually evolved into a much larger engineering project involving autonomous software development, multi-agent systems, security, and computational infrastructure. Throughout this journey, one of the most important things I have learned is that generating software and engineering software are two very different problems. An AI-generated application can look complete and function as expected while still containing serious architectural, security, and reliability issues. 
 
